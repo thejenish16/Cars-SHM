@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- links -->
+  <link href="../src/output.css" rel="stylesheet" />
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet" />
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+  <!-- Swiper's CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <!-- scrollreveal -->
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <title>NESHVI MOTORS</title>
+</head>
+
+<body style="background-color: #000209;">
+  <header class="fixed top-0 left-0 right-0  z-50" id="navbar">
+    <!-- pc screen -->
+    <nav class="container w-3/4 h-20 text-light-white-color flex items-center justify-between">
+      <a class="flex text-base items-center gap-1 hover:text-first-color ease-in duration-200" href="">
+        <i class="ri-steering-line"></i> NESHVI MOTORS
+      </a>
+      <ul class="hidden lg:inline-flex text-base items-center gap-7">
+        <li>
+          <a class="hover:text-first-color ease-in duration-200 smooth-scroll" href="#home">Home</a>
+        </li>
+        <li>
+          <a class="hover:text-first-color ease-in duration-200 smooth-scroll" href="#about">About</a>
+        </li>
+        <li>
+          <a class="hover:text-first-color ease-in duration-200 smooth-scroll" href="#popular">Popular</a>
+        </li>
+        <li>
+          <a class="hover:text-first-color ease-in duration-200 smooth-scroll" href="#featured">Featured</a>
+        </li>
+      </ul>
+
+      <!-- mobile screen -->
+      <div onclick="nav()" class="lg:hidden cursor-pointer absolute right-14 text-base z-50">
+        <i id="nav-icon" class="ri-menu-line"></i>
+      </div>
+
+      <div class="moblie-screen lg:hidden">
+        <ul id="navUl"
+          class="lg:hidden hover:ease-in duration-75 bg-nav-color w-full h-screen -left-full top-0 absolute text-base grid place-items-center py-28 z-10">
+          <li>
+            <a class="hover:text-first-color ease-in duration-200" href="#home">Home</a>
+          </li>
+          <li>
+            <a class="hover:text-first-color ease-in duration-200" href="#about">About</a>
+          </li>
+          <li>
+            <a class="hover:text-first-color ease-in duration-200" href="#popular">Popular</a>
+          </li>
+          <li>
+            <a class="hover:text-first-color ease-in duration-200" href="#featured">Featured</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+  <main class="mx-auto overflow-hidden">
+    <!-- home -->
+    <section id="home" class="pt-28 relative" style="margin-top: 20px;">
+      <div class="home-data font-medium max-w-4xl mx-auto relative">
+        <div class="absolute top-0 left-0 right-0 z-10 text-center pt-16">
+          <h1 class="home-title text-white font-semibold text-h1-f-pc mb-6">
+            Choose the Best Cars
+          </h1>
+          <h2 class="home-subtitle text-light-white-color text-base mb-4">
+            Top models from leading brands
+          </h2>
+          <h3 class="home-elec text-light-color mb-6">
+            <span class="text-first-color"><i class="ri-flashlight-line"></i></span>
+            Curated from premium brands
+          </h3>
+          <!-- car info -->
+          <div class="home-info flex justify-center items-center gap-14 mt-5">
+            <!-- info-1 -->
+            <div class="text-center">
+              <div class="rounded-full mx-auto w-7 h-7 flex justify-center items-center bg-container-color">
+                <i class="ri-temp-hot-line text-light-white-color"></i>
+              </div>
+              <div class="home-no text-light-white-color">24°</div>
+              <div class="text-smaller-font-size text-light-color">TEMP</div>
+            </div>
+            <!-- info-2 -->
+            <div class="text-center">
+              <div class="rounded-full mx-auto w-7 h-7 flex justify-center items-center bg-container-color">
+                <i class="ri-temp-hot-line text-light-white-color"></i>
+              </div>
+              <div class="home-no text-light-white-color">873</div>
+              <div class="text-smaller-font-size text-light-color">MILEAGE</div>
+            </div>
+            <!-- info-3 -->
+            <div class="text-center">
+              <div class="rounded-full mx-auto w-7 h-7 flex justify-center items-center bg-container-color">
+                <i class="ri-temp-hot-line text-light-white-color"></i>
+              </div>
+              <div class="home-no text-light-white-color">94%</div>
+              <div class="text-smaller-font-size text-light-color">BATTERY</div>
+            </div>
+          </div>
+        </div>
+        <div class="home-img">
+          <img class="w-full max-w-4xl mx-auto" src="img/h-bg-1.jpg" />
+        </div>
+
+        <!-- btn -->
+        <div id="start-btn" class="start-btn flex justify-center items-center my-20 cursor-pointer opacity-0 invisible"
+          style="z-index: 9999; margin-top: -150px;">
+          <div
+            class="animate-ping w-36 h-36 absolute border-4 rounded-[100%] flex justify-center items-center border-bor-color opacity-75"
+            style="z-index: 9999;">
+          </div>
+          <div class="w-36 h-36 border-4 rounded-[100%] flex justify-center items-center border-bor-color">
+            <div class="home-btn w-24 h-24 border-2 rounded-[100%] border-bor-color flex justify-center items-center">
+              <div class="text-white">Start</div>
+            </div>
+          </div>
+        </div>
+        <!-- Audio element for car engine sound -->
+        <audio id="car-engine-sound" preload="auto">
+          <source src="audio/car-engine-roaring-376881.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+    </section>
+    <!-- about -->
+    <section id="about" class="flex justify-center items-center pt-20 mx-auto">
+      <div class="flex max-lg:inline-block items-center">
+        <div class="about-img relative -z-10">
+          <img class="rotating-car w-[390px] h-auto object-contain rounded-md max-[370px]:w-[290px]" src="img/T1.png"
+            alt="" />
+        </div>
+        <!-- info -->
+        <div class="about-title ml-10 mt-5 max-lg:ml-0 max-lg:mt-24 max-lg:mb-6">
+          <div class="text-white text-h1-f-pc font-semibold">
+            Machines With <br />
+            Future Technology
+          </div>
+          <div class="w-80 max-[370px]:w-[250px] h-auto text-light-color mt-5">
+            See the future with high-performance electric cars produced by
+            renowned brands. They feature futuristic builds and designs with
+            new and innovative platforms that last a long time.
+          </div>
+          <div class="flex items-center gap-5 mt-5">
+            <button class="rounded-md px-6 py-3 text-normal-font-size text-white bg-first-color">
+              Know more
+            </button>
+            <div
+              class="stats-card w-[180px] h-24 backdrop-blur-[20px] bg-gradient-to-br from-[rgba(255,255,255,0.15)] to-[rgba(255,255,255,0.05)] rounded-xl text-center p-5 border border-[rgba(255,255,255,0.2)] shadow-2xl transform hover:scale-105 transition-all duration-300">
+              <div class="text-white font-bold text-xl drop-shadow-lg">2.500+</div>
+              <div class="text-light-color text-smaller-font-size drop-shadow-sm">
+                Supercharges placed along popular routes
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- popular -->
+    <section id="popular" class="pt-24 pl-9 pr-9">
+      <h1 class="popular-title text-h1-f-pc font-semibold text-white text-center">
+        Choose Your Electric Car <br />
+        Of The Porsche Brand
+      </h1>
+      <!-- section -->
+      <div class="swiper popular-section max-w-[900px] h-[400px] mx-auto mt-16 -z-50 overflow-hidden">
+        <!-- pagination -->
+        <div class="swiper-wrapper max-w-[850px]">
+          <!-- box-1 -->
+          <div
+            class="swiper-slide max-w-[290px] max-h-[335px] relative rounded-2xl p-5 grid place-content-center bg-container-color">
+            <!-- names -->
+            <div class="inline-block">
+              <div class="car-name text-white font-medium text-base">
+                Porsche
+              </div>
+              <div class="car-model text-small-font-size text-light-color">
+                Turbo S
+              </div>
+            </div>
+            <!-- img -->
+            <div class="pt-3 pb-3">
+              <img class="w-[195px] duration-[.3s] hover:translate-y-[-.25rem]" src="img/popular1.png" />
+            </div>
+            <!-- info -->
+            <div class="info-section flex flex-wrap gap-x-4 gap-y-2 pt-4 text-small-font-size text-white">
+              <div><i class="ri-speed-up-line"></i> <span>3.7 Sec</span></div>
+              <div>
+                <i class="ri-funds-box-line"></i> <span>356 Km/h</span>
+              </div>
+              <div>
+                <i class="ri-charging-pile-2-line"></i> <span>Electric</span>
+              </div>
+            </div>
+            <!-- price and button -->
+            <h3 class="text-base text-white mt-4 font-medium">$175,900</h3>
+            <div
+              class="absolute right-0 bottom-0 w-12 h-12 rounded-tl-2xl rounded-br-2xl grid place-content-center bg-first-color">
+              <i class="ri-shopping-bag-2-fill text-white"></i>
+            </div>
+          </div>
+          <!-- box-2 -->
+          <div
+            class="swiper-slide max-w-[290px] max-h-[335px] relative rounded-2xl p-5 grid place-content-center bg-container-color">
+            <!-- names -->
+            <div class="inline-block">
+              <div class="car-name text-white font-medium text-base">
+                Porsche
+              </div>
+              <div class="car-model text-small-font-size text-light-color">
+                Taycan
+              </div>
+            </div>
+            <!-- img -->
+            <div class="pr-0 pt-3 pb-3">
+              <img class="w-[195px] duration-[.3s] hover:translate-y-[-.25rem]" src="img/popular2.png" />
+            </div>
+            <!-- info -->
+            <div class="info-section flex flex-wrap gap-x-4 gap-y-2 pt-4 text-small-font-size text-white">
+              <div><i class="ri-speed-up-line"></i> <span>3.7 Sec</span></div>
+              <div>
+                <i class="ri-funds-box-line"></i> <span>356 Km/h</span>
+              </div>
+              <div>
+                <i class="ri-charging-pile-2-line"></i> <span>Electric</span>
+              </div>
+            </div>
+            <!-- price and button -->
+            <h3 class="text-base text-white mt-4 font-medium">$114,900</h3>
+            <div
+              class="absolute right-0 bottom-0 w-12 h-12 rounded-tl-2xl rounded-br-2xl grid place-content-center bg-first-color">
+              <i class="ri-shopping-bag-2-fill text-white"></i>
+            </div>
+          </div>
+          <!-- box-3 -->
+          <div
+            class="swiper-slide max-w-[290px] max-h-[335px] relative rounded-2xl p-5 grid place-content-center bg-container-color">
+            <!-- names -->
+            <div class="inline-block">
+              <div class="car-name text-white font-medium text-base">
+                Porsche
+              </div>
+              <div class="car-model text-small-font-size text-light-color">
+                Turbo S Cross
+              </div>
+            </div>
+            <!-- img -->
+            <div class="pr-0 pt-3 pb-3">
+              <img class="w-[195px] duration-[.3s] hover:translate-y-[-.25rem]" src="img/popular3.png" />
+            </div>
+            <!-- info -->
+            <div class="info-section flex flex-wrap gap-x-4 gap-y-2 pt-4 text-small-font-size text-white">
+              <div><i class="ri-speed-up-line"></i> <span>3.7 Sec</span></div>
+              <div>
+                <i class="ri-funds-box-line"></i> <span>356 Km/h</span>
+              </div>
+              <div>
+                <i class="ri-charging-pile-2-line"></i> <span>Electric</span>
+              </div>
+            </div>
+            <!-- price and button -->
+            <h3 class="text-base text-white mt-4 font-medium">$150,900</h3>
+            <div
+              class="absolute right-0 bottom-0 w-12 h-12 rounded-tl-2xl rounded-br-2xl grid place-content-center bg-first-color">
+              <i class="ri-shopping-bag-2-fill text-white"></i>
+            </div>
+          </div>
+          <!-- box-4 -->
+          <div
+            class="swiper-slide max-w-[290px] max-h-[335px] relative rounded-2xl p-5 grid place-content-center bg-container-color">
+            <!-- names -->
+            <div class="inline-block">
+              <div class="car-name text-white font-medium text-base">
+                Porsche
+              </div>
+              <div class="car-model text-small-font-size text-light-color">
+                Boxster 718
+              </div>
+            </div>
+            <!-- img -->
+            <div class="pr-0 pt-3 pb-3">
+              <img class="w-[195px] duration-[.3s] hover:translate-y-[-.25rem]" src="img/popular4.png" />
+            </div>
+            <!-- info -->
+            <div class="info-section flex flex-wrap gap-x-4 gap-y-2 pt-4 text-small-font-size text-white">
+              <div><i class="ri-speed-up-line"></i> <span>3.7 Sec</span></div>
+              <div>
+                <i class="ri-funds-box-line"></i> <span>356 Km/h</span>
+              </div>
+              <div>
+                <i class="ri-charging-pile-2-line"></i> <span>Electric</span>
+              </div>
+            </div>
+            <!-- price and button -->
+            <h3 class="text-base text-white mt-4 font-medium">$125,900</h3>
+            <div
+              class="absolute right-0 bottom-0 w-12 h-12 rounded-tl-2xl rounded-br-2xl grid place-content-center bg-first-color">
+              <i class="ri-shopping-bag-2-fill text-white"></i>
+            </div>
+          </div>
+          <!-- box-5 -->
+          <div
+            class="swiper-slide max-w-[290px] max-h-[335px] relative rounded-2xl p-5 grid place-content-center bg-container-color">
+            <!-- names -->
+            <div class="inline-block">
+              <div class="car-name text-white font-medium text-base">
+                Porsche
+              </div>
+              <div class="car-model text-small-font-size text-light-color">
+                Cayman
+              </div>
+            </div>
+            <!-- img -->
+            <div class="pr-0 pt-3 pb-3">
+              <img class="w-[195px] duration-[.3s] hover:translate-y-[-.25rem]" src="img/popular5.png" />
+            </div>
+            <!-- info -->
+            <div class="info-section flex flex-wrap gap-x-4 gap-y-2 pt-4 text-small-font-size text-white">
+              <div><i class="ri-speed-up-line"></i> <span>3.7 Sec</span></div>
+              <div>
+                <i class="ri-funds-box-line"></i> <span>356 Km/h</span>
+              </div>
+              <div>
+                <i class="ri-charging-pile-2-line"></i> <span>Electric</span>
+              </div>
+            </div>
+            <!-- price and button -->
+            <h3 class="text-base text-white mt-4 font-medium">$128,900</h3>
+            <div
+              class="absolute right-0 bottom-0 w-12 h-12 rounded-tl-2xl rounded-br-2xl grid place-content-center bg-first-color">
+              <i class="ri-shopping-bag-2-fill text-white"></i>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+    <!-- more features -->
+    <section id="more-features" class="pt-24 w-[368px] max-sm:w-[20rem] h-auto mx-auto">
+      <h1 class="popular-title text-h1-f-pc font-semibold text-white text-center">
+        More Features
+      </h1>
+      <!-- map img -->
+      <div class="more-features grid place-content-center relative mt-16">
+        <!-- map img -->
+        <div class="mx-auto">
+          <div class="-z-20 absolute left-0">
+            <img class="map-img max-w-[24rem] max-sm:w-[19.5rem]" src="../code/img/map.svg" alt="map image" />
+          </div>
+          <!-- car img -->
+          <div class="car-function">
+            <div class="car-img -z-10">
+              <img class="w-44" src="../code/img/features.png" alt="car image" />
+            </div>
+            <!-- car-info  1 -->
+            <div class="more-car-info">
+              <div
+                class="card-box w-[120px] h-24 absolute backdrop-blur-[20px] bg-[hsl(0, 0%, 100%), .1] rounded-xl top-10 left-4 text-center p-5">
+                <div class="text-white font-medium">800v</div>
+                <p class="text-light-color text-smaller-font-size">
+                  Turbo <br />
+                  Chargin
+                </p>
+              </div>
+              <!-- 2 -->
+              <div
+                class="card-box w-[120px] h-24 absolute backdrop-blur-[20px] bg-[hsl(0, 0%, 100%), .1] rounded-xl top-36 right-4 text-center p-5">
+                <div class="text-white font-medium">350</div>
+                <p class="text-light-color text-smaller-font-size">
+                  Turbo <br />
+                  Chargin
+                </p>
+              </div>
+              <!-- 3 -->
+              <div
+                class="card-box w-[120px] h-24 absolute backdrop-blur-[20px] bg-[hsl(0, 0%, 100%), .1] rounded-xl top-60 left-6 text-center p-5">
+                <div class="text-white font-medium">480</div>
+                <p class="text-light-color text-smaller-font-size">
+                  Km <br />
+                  Travel
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- more Featured Luxury Cars -->
+    <section id="featured" class="pt-24 mx-auto">
+      <h1 class="feature-title text-h1-f-pc font-semibold text-white text-center">
+        Featured Luxury Cars
+      </h1>
+      <!-- option -->
+      <div class="featured-luxury-cars mx-auto max-w-[56.5rem] h-auto">
+        <!-- selection -->
+        <div class="car-option flex justify-center items-center gap-5 mt-10">
+          <button data-filter="all">
+            <div class="active-fc car-logo w-14 h-14 grid place-content-center rounded-xl bg-container-color text-white">
+              All
+            </div>
+          </button>
+          <button data-filter=".porsche">
+            <div class="car-logo w-14 h-14 grid place-content-center rounded-xl bg-container-color">
+              <img class="w-7" src="img/logo1.png" alt="logo" />
+            </div>
+          </button>
+          <button data-filter=".audi">
+            <div class="car-logo w-14 h-14 grid place-content-center rounded-xl bg-container-color">
+              <img class="w-7" src="img/logo2.png" alt="logo" />
+            </div>
+          </button>
+          <button data-filter=".tesla">
+            <div class="car-logo w-14 h-14 grid place-content-center rounded-xl bg-container-color">
+              <img class="w-7" src="img/logo3.png" alt="logo" />
+            </div>
+          </button>
+          <button data-filter=".bmw">
+            <div class="car-logo w-14 h-14 grid place-content-center rounded-xl bg-container-color">
+              <img class="w-7" src="img/logo4.png" alt="logo" />
+            </div>
+          </button>
+          <button data-filter=".mercedes">
+            <div class="car-logo w-14 h-14 grid place-content-center rounded-xl bg-container-color">
+              <img class="w-7" src="img/logo5.png" alt="logo" />
+            </div>
+          </button>
+          <button data-filter=".ferrari">
+            <div class="car-logo w-14 h-14 grid place-content-center rounded-xl bg-container-color">
+              <img class="w-7" src="img/logo6.png" alt="logo" />
+            </div>
+          </button>
+        </div>
+        <!-- cars -->
+        <div class="all-car w-full flex flex-wrap pt-10 justify-center items-center gap-5">
+          <!-- Tesla cars -->
+          <div
+            class="cars mix tesla max-w-[250px] max-h-[380px] relative rounded-2xl p-8 grid place-content-center bg-container-color">
+            <!-- names -->
+            <div class="inline-block">
+              <div class="car-name text-white font-medium text-base">
+                Tesla
+              </div>
+              <div class="car-model text-small-font-size text-light-color">
+                Model X
+              </div>
+            </div>
+            <!-- img -->
+            <div class="pt-3 pb-3">
+              <img class="w-[195px] duration-[.3s] hover:translate-y-[-.25rem]" src="img/featured1.png" />
+            </div>
+            <!-- price and button -->
+            <h3 class="text-base text-white mt-4 font-medium">$98,900</h3>
+            <div
+              class="absolute right-0 bottom-0 w-12 h-12 rounded-tl-2xl rounded-br-2xl grid place-content-center bg-first-color cursor-pointer">
+              <i class="ri-arrow-right-line text-white"></i>
+            </div>
+          </div>
+          <div
+            class="cars mix tesla max-w-[250px] max-h-[380px] relative rounded-2xl p-8 grid place-content-center bg-container-color">
+            <!-- names -->
+            <div class="inline-block">
+              <div class="car-name text-white font-medium text-base">
+                Tesla
+              </div>
+              <div class="car-model text-small-font-size text-light-color">
+                Model 3
+              </div>
+            </div>
+            <!-- img -->
+            <div class="pt-3 pb-3">
+              <img class="w-[195px] duration-[.3s] hover:translate-y-[-.25rem]" src="img/featured2.png" />
+            </div>
+            <!-- price and button -->
+            <h3 class="text-base text-white mt-4 font-medium">$45,900</h3>
+            <div
+              class="absolute right-0 bottom-0 w-12 h-12 rounded-tl-2xl rounded-br-2xl grid place-content-center bg-first-color cursor-pointer">
+              <i class="ri-arrow-right-line text-white"></i>
+            </div>
+          </div>
+          <!-- Audi cars -->
+          <div
+            class="cars mix audi max-w-[250px] max-h-[380px] relative rounded-2xl p-8 grid place-content-center bg-container-color">
+            <!-- names -->
+            <div class="inline-block">
+              <div class="car-name text-white font-medium text-base">
+                Audi
+              </div>
+              <div class="car-model text-small-font-size text-light-color">
+                E-tron
+              </div>
+            </div>
+            <!-- img -->
+            <div class="pt-3 pb-3">
+              <img class="w-[195px] duration-[.3s] hover:translate-y-[-.25rem]" src="img/featured3.png" />
+            </div>
+            <!-- price and button -->
+            <h3 class="text-base text-white mt-4 font-medium">$98,900</h3>
+            <div
+              class="absolute right-0 bottom-0 w-12 h-12 rounded-tl-2xl rounded-br-2xl grid place-content-center bg-first-color cursor-pointer">
+              <i class="ri-arrow-right-line text-white"></i>
+            </div>
+          </div>
+          <!-- Porsche cars -->
+          <div
+            class="cars mix porsche max-w-[250px] max-h-[380px] relative rounded-2xl p-8 grid place-content-center bg-container-color">
+            <!-- names -->
+            <div class="inline-block">
+              <div class="car-name text-white font-medium text-base">
+                Porsche
+              </div>
+              <div class="car-model text-small-font-size text-light-color">
+                Boxster 987
+              </div>
+            </div>
+            <!-- img -->
+            <div class="pt-3 pb-3">
+              <img class="w-[195px] duration-[.3s] hover:translate-y-[-.25rem]" src="img/featured4.png" />
+            </div>
+            <!-- price and button -->
+            <h3 class="text-base text-white mt-4 font-medium">$126,900</h3>
+            <div
+              class="absolute right-0 bottom-0 w-12 h-12 rounded-tl-2xl rounded-br-2xl grid place-content-center bg-first-color cursor-pointer">
+              <i class="ri-arrow-right-line text-white"></i>
+            </div>
+          </div>
+          <div
+            class="cars mix porsche max-w-[250px] max-h-[380px] relative rounded-2xl p-8 grid place-content-center bg-container-color">
+            <!-- names -->
+            <div class="inline-block">
+              <div class="car-name text-white font-medium text-base">
+                Porsche
+              </div>
+              <div class="car-model text-small-font-size text-light-color">
+                Panamera
+              </div>
+            </div>
+            <!-- img -->
+            <div class="pt-3 pb-3">
+              <img class="w-[195px] duration-[.3s] hover:translate-y-[-.25rem]" src="img/featured5.png" />
+            </div>
+            <!-- price and button -->
+            <h3 class="text-base text-white mt-4 font-medium">$126,900</h3>
+            <div
+              class="absolute right-0 bottom-0 w-12 h-12 rounded-tl-2xl rounded-br-2xl grid place-content-center bg-first-color cursor-pointer">
+              <i class="ri-arrow-right-line text-white"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- logos -->
+    <section id="logos" class="pt-20">
+      <div class="logos flex flex-wrap justify-center items-center gap-5">
+        <div class="w-32 h-32 grid place-content-center rounded-lg">
+          <img class="w-16" src="img/logo1.png" alt="" />
+        </div>
+        <div class="w-32 h-32 grid place-content-center rounded-lg">
+          <img class="w-16" src="img/logo2.png" alt="" />
+        </div>
+        <div class="w-32 h-32 grid place-content-center rounded-lg">
+          <img class="w-16" src="img/logo3.png" alt="" />
+        </div>
+        <div class="w-32 h-32 grid place-content-center rounded-lg">
+          <img class="w-16" src="img/logo4.png" alt="" />
+        </div>
+        <div class="w-32 h-32 grid place-content-center rounded-lg">
+          <img class="w-16" src="img/logo5.png" alt="" />
+        </div>
+        <div class="w-32 h-32 grid place-content-center rounded-lg">
+          <img class="w-16" src="img/logo6.png" alt="" />
+        </div>
+      </div>
+    </section>
+    <!-- footer -->
+    <footer class="pt-20">
+      <div class="flex flex-wrap justify-center w-full items-start mx-auto gap-20 max-md:inline-block max-md:pl-5">
+        <!-- company name -->
+        <div class="flex-col max-sm:p-2">
+          <div class="footer-title flex items-center text-h1-f-pc font-semibold pt-10 text-white">
+            <i class="ri-steering-line"></i> NESHVI MOTORS
+          </div>
+          <p class="footer-list text-light-white-color pt-5">
+            We offer the best electric cars of <br />
+            the most recognized brands in <br />
+            the world.
+          </p>
+        </div>
+        <!-- menu -->
+        <div class="pt-10">
+          <div class="footer-title text-h1-f-pc font-semibold text-white">
+            Company
+          </div>
+          <ul class="pt-4 footer-list">
+            <li class="text-light-white-color list-none">About</li>
+            <li class="text-light-white-color list-none">Cars</li>
+            <li class="text-light-white-color list-none">History</li>
+            <li class="text-light-white-color list-none">Shop</li>
+          </ul>
+        </div>
+        <!-- Information -->
+        <div class="pt-10">
+          <div class="footer-title text-h1-f-pc font-semibold text-white">
+            Information
+          </div>
+          <ul class="pt-4 footer-list">
+            <li class="text-light-white-color list-none">Request a quote</li>
+            <li class="text-light-white-color list-none">Find a dealer</li>
+            <li class="text-light-white-color list-none">Contact us</li>
+            <li class="text-light-white-color list-none">Services</li>
+          </ul>
+        </div>
+        <!-- Follow us -->
+        <div class="pt-10">
+          <div class="footer-title text-h1-f-pc font-semibold text-white">
+            Follow us
+          </div>
+          <ul class="footer-list gap-5 pt-4 flex">
+            <li class="text-light-white-color list-none text-base">
+              <i class="ri-facebook-line"></i>
+            </li>
+            <li class="text-light-white-color list-none text-base">
+              <i class="ri-instagram-line"></i>
+            </li>
+            <li class="text-light-white-color list-none text-base">
+              <i class="ri-twitter-x-line"></i>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <!-- copyright -->
+      <div class="footer-title text-center text-light-color pt-20 pb-4">
+        <a href="https://kaushalsahu07.github.io/portfolio/">cd.kaushal. All rights reserved.</a>
+      </div>
+    </footer>
+    <!-- scroll up -->
+    <a class="scroll-up w-8 h-8 grid place-content-center bg-container-color fixed right-10 -bottom-[50%] rounded-lg ease-in duration-300"
+      href="#">
+      <i class="ri-arrow-up-line text-white"></i>
+    </a>
+  </main>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <!-- mixitup js -->
+  <script src="../code/js/mixitup.min.js"></script>
+  <!-- javascript -->
+  <script src="./js/main.js"></script>
+</body>
+
+</html>

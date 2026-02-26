@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  padding: 0;
+  margin: 0;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Exo", sans-serif;
+}
+
+.animate-ping {
+  z-index: -10;
+}
+
+.swiper-pagination-bullet {
+  background: hsl(219, 4%, 55%) !important;
+}
+
+.swiper-pagination-bullet-active {
+  background: hsl(219, 69%, 56%) !important;
+}
+
+.active-fc {
+  background: hsl(219, 69%, 56%) !important;
+}
+
+.show-scroll {
+  bottom: 15%;
+}
+
+
+/* About section image styling */
+.about-img img {
+  object-fit: contain;
+  max-height: 300px;
+  width: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+/* 3D Stats Card */
+.stats-card {
+  position: relative;
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.3),
+    0 2px 16px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.stats-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.stats-card:hover {
+  box-shadow:
+    0 12px 40px rgba(0, 0, 0, 0.4),
+    0 4px 20px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+/* Rotating Car Animation */
+@keyframes rotate360 {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.rotating-car {
+  animation: rotate360 8s linear infinite;
+  transform-origin: center;
+}
